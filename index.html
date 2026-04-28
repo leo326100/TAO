@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>八卦人格测试</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 开始页面 -->
+        <div id="start-page" class="page active">
+            <div class="title-section">
+                <h1>八卦人格测试</h1>
+                <div class="subtitle">探索你的内在气质</div>
+            </div>
+            <button id="start-btn" class="primary-btn">开始测试</button>
+            <button id="history-btn" class="secondary-btn">查看历史记录</button>
+        </div>
+
+        <!-- 测试页面 -->
+        <div id="test-page" class="page">
+            <div class="progress-bar">
+                <div id="progress" class="progress-fill"></div>
+            </div>
+            <div class="question-counter">
+                <span id="current-question">1</span> / <span id="total-questions">16</span>
+            </div>
+            <div id="question-container">
+                <h2 id="question-text" class="question-text"></h2>
+                <div id="options-container" class="options-container"></div>
+            </div>
+        </div>
+
+        <!-- 结果页面 -->
+        <div id="result-page" class="page">
+            <div class="result-content">
+                <div class="result-symbol" id="result-symbol"></div>
+                <h2 id="result-title" class="result-title"></h2>
+                <div id="result-description" class="result-description"></div>
+                <div class="result-actions">
+                    <button id="restart-btn" class="primary-btn">重新测试</button>
+                    <button id="save-btn" class="secondary-btn">保存结果</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 历史记录页面 -->
+        <div id="history-page" class="page">
+            <h2>历史记录</h2>
+            <div id="history-list" class="history-list"></div>
+            <button id="back-btn" class="secondary-btn">返回</button>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="results.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
